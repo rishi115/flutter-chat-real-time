@@ -1,4 +1,4 @@
-# flutter-real-time-chat
+# flutter-chat-real-time
 
 Production-tested patterns for building real-time chat and messaging features in Flutter.
 
@@ -21,7 +21,7 @@ Production-tested patterns for building real-time chat and messaging features in
 ## Install
 
 ```bash
-npx skills add cometchat/flutter-real-time-chat-skill
+npx skills add rishi115/flutter-chat-real-time
 ```
 
 ## Tech Stack

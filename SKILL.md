@@ -1,5 +1,5 @@
 ---
-name: flutter-real-time-chat
+name: flutter-chat-real-time
 description: >
   Use when building real-time chat, messaging, or communication features in Flutter.
   Covers WebSocket connection lifecycle, ping/pong keep-alive, automatic reconnection,
